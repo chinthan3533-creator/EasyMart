@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # EasyMart - Simple MERN eCommerce Website
 
 EasyMart is a beginner-friendly MERN stack eCommerce project made for a student resume. It includes authentication, product browsing, cart management, and a small admin dashboard for product CRUD operations.
