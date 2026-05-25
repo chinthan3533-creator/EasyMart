@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # EasyMart - Simple MERN eCommerce Website
 
 EasyMart is a beginner-friendly MERN stack eCommerce project made for a student resume. It includes authentication, product browsing, cart management, and a small admin dashboard for product CRUD operations.
@@ -160,3 +161,7 @@ The app avoids Redux to keep the project simple. React Context manages authentic
 - WebSockets
 - AI features
 - Microservices
+=======
+# EasyMart
+A simple Ecommerce Web Application
+>>>>>>> 46a44410a484ec01218a600633bbcd4a7fecc361
