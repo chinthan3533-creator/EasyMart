@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background: #eef3ff;
+  color: #17231f;
+}
+
+.container-page {
+  @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+}
+
+.btn-primary {
+  @apply rounded-xl bg-blue-600 px-4 py-2 font-bold text-white shadow-sm transition hover:-translate-y-0.5 hover:bg-blue-700 hover:shadow-md disabled:cursor-not-allowed disabled:opacity-60;
+}
+
+.btn-secondary {
+  @apply rounded-xl border border-slate-300 bg-white px-4 py-2 font-bold text-slate-700 transition hover:border-blue-600 hover:text-blue-700 disabled:cursor-not-allowed disabled:opacity-60;
+}
+
+.btn-accent {
+  @apply rounded-xl bg-yellow-300 px-4 py-2 font-black text-slate-950 shadow-sm transition hover:-translate-y-0.5 hover:bg-yellow-200 hover:shadow-md;
+}
+
+.input-field {
+  @apply w-full rounded-xl border border-slate-300 px-3 py-2 outline-none transition focus:border-blue-600 focus:ring-2 focus:ring-blue-100;
+}
